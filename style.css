@@ -158,6 +158,13 @@ body.fs-mode #player { padding: 0; }
   opacity: .01; pointer-events: none; z-index: -1;
 }
 
+/* ---------- узкий экран телефона: прячем логотип, чтобы поиску хватило места ---------- */
+@media (max-width: 600px) {
+  .brand { display: none !important; }
+  #topbar { gap: 8px; padding-left: 10px; padding-right: 10px; }
+  #searchBtn { padding: 0 14px; }
+}
+
 /* ---------- landscape phone ---------- */
 @media (orientation: landscape) and (max-height: 520px) {
   #playerWrap { max-height: 88dvh; }

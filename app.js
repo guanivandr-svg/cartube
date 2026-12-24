@@ -124,9 +124,10 @@
       const v = list[i];
       const d = v.duration > 0 ? '<span class="dur">' + fmtDur(v.duration) + '</span>' : '';
       const fb = "this.onerror=null;this.src='" + thumbSmall(v.id) + "';this.onerror=function(){this.style.display='none'}";
+      const first = i < 6 ? 'eager' : 'lazy';
       parts.push(
         '<article class="card" data-list="' + listName + '" data-idx="' + i + '" tabindex="0">' +
-          '<div class="thumb"><img loading="lazy" src="' + thumbFor(v.id) + '" alt="" onerror="' + fb + '">' + d + '</div>' +
+          '<div class="thumb"><img loading="' + first + '" decoding="async" src="' + thumbFor(v.id) + '" alt="" onerror="' + fb + '">' + d + '</div>' +
           '<div class="ctitle">' + esc(v.title) + '</div>' +
           '<div class="cchan">' + esc(v.channel || '') + '</div>' +
         '</article>'

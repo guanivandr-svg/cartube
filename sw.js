@@ -1,4 +1,4 @@
-const CACHE = 'cartube-v1';
+const CACHE = 'cartube-v2';
 const ASSETS = [
   './',
   './index.html',
